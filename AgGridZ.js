@@ -2167,6 +2167,9 @@ class GridComponent {
                 }
             }
             else {
+                if (this.treeData) {
+                    this.rowMap = this.assignNodeIds(this.rowData);
+                }
                 this.setGridRowData();
             }
             this.gridApi.setGridOption("loading", false);
